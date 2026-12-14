@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "shared-head",
+      "name": "Shared Head",
+      "name_zh": "通用头部白模",
+      "category": "characters",
+      "glb": "characters/shared-head/model.glb",
+      "blend": "characters/shared-head/model.blend",
+      "preview": "characters/shared-head/preview.png",
+      "license": "CC0-1.0",
+      "triangles": 7024,
+      "animations": [],
+      "sha256": {
+        "glb": "fcdf7fe64fbde3d7109ebac33b5a22d5373c9217359a60fd74d9783704021df0",
+        "blend": "ad61cfe4a7901e8a618ec19b1a6d747a85de5ab843787266eb96739e531c5066",
+        "preview": "799ef004d61a6cccd7699350dd93366f0bb1e39475c799514a5dd02669a2b174"
+      }
+    },
+    {
+      "id": "ribbon",
+      "name": "Ribbon",
+      "name_zh": "缎带少女",
+      "category": "characters",
+      "glb": "characters/ribbon/model.glb",
+      "blend": "characters/ribbon/model.blend",
+      "preview": "characters/ribbon/preview.png",
+      "license": "CC0-1.0",
+      "triangles": 13204,
+      "animations": [],
+      "sha256": {
+        "glb": "1e1f49e1db16a4df86e8e79d9894633dc7c2fcfb1b917d1721391f22d4bcb53e",
+        "blend": "f062b9930d4ff319e2033b905c105b2edb79dea6b1bce5f589aa1a473c87b4f8",
+        "preview": "af8da79bceebd4618e615bff558e57a0ed78bd184a99ed5d51455895ddade1c4"
+      }
+    },
+    {
+      "id": "courier",
+      "name": "Wind Courier",
+      "name_zh": "听风旅人",
+      "category": "characters",
+      "glb": "characters/courier/model.glb",
+      "blend": "characters/courier/model.blend",
+      "preview": "characters/courier/preview.png",
+      "paint": "characters/courier/paint.png",
+      "license": "CC0-1.0",
+      "triangles": 6500,
+      "animations": [
+        "Glide",
+        "Joy",
+        "Land",
+        "Listen",
+        "Look up",
+        "On the pier",
+        "Run",
+        "Sea breeze"
+      ],
+      "sha256": {
+        "glb": "3734686394ccd827452eccc9f5856cf69b5f0ff91d99fc1c1bd4d1980b344eb4",
+        "blend": "70964f5422daecccc8e5a2065cde93c5f4a8fe1f9cbd908d255c79793119381a",
+        "preview": "2efa669ff5646435044492d3c9872ba85a01a309cc171f775b284cebdb71f407",
+        "paint": "ee5fa1e79a55988e6e8b40454af7e1d3596c6515c0bafc83434047263b0fb328"
+      }
+    },
+    {
+      "id": "minnow",
+      "name": "Minnow",
+      "name_zh": "小满",
+      "category": "characters",
+      "glb": "characters/minnow/model.glb",
+      "blend": "characters/minnow/model.blend",
+      "preview": "characters/minnow/preview.png",
+      "paint": "characters/minnow/paint.png",
+      "license": "CC0-1.0",
+      "triangles": 5212,
+      "animations": [
+        "ControlsAction"
+      ],
+      "sha256": {
+        "glb": "94d110f9c303fca28d52b6ac50265e4e87f8fc440933c9ef097095f01ce58c03",
+        "blend": "7f26c04c65f7825cd78b1b7f3af7cb9169e5b8c992938985470972fb19ecccad",
+        "preview": "d3a521284fd6b4d36e524da09d55945a32c3369186d1861b1e34f796f4d7097e",
+        "paint": "6b3265109f7c25231749be731a40ee7b155feeef07a79018ad80af2bca5d79d2"
+      }
+    },
+    {
+      "id": "skipper",
+      "name": "Skipper",
+      "name_zh": "船长妈妈",
+      "category": "characters",
+      "glb": "characters/skipper/model.glb",
+      "blend": "characters/skipper/model.blend",
+      "preview": "characters/skipper/preview.png",
+      "paint": "characters/skipper/paint.png",
+      "license": "CC0-1.0",
+      "triangles": 4390,
+      "animations": [],
+      "sha256": {
+        "glb": "12a60f431258f341178dd8cc46e78d16389bfb407075415d7891b0b659f11a9a",
+        "blend": "bbb047149b0b943183b8d12e1f7c570dc4c630e0c27c22c97e03c66bce78950c",
+        "preview": "d349f60819d28a8bac288c2aae7212e77d2fc7378f857bfd8ebf80e313675cfd",
+        "paint": "7fa62e7d6782d6bae1ebcd13d8852b0178d89beb37ce897df0e5119051954c2c"
+      }
+    },
+    {
+      "id": "wing",
+      "name": "Whale Wing",
+      "name_zh": "鲸尾翼",
+      "category": "props",
+      "glb": "props/wing/model.glb",
+      "blend": "props/wing/model.blend",
+      "preview": "props/wing/preview.png",
+      "license": "CC0-1.0",
+      "triangles": 316,
+      "animations": [
+        "Bank"
+      ],
+      "sha256": {
+        "glb": "0cd17cf531efd1e6b78467d476b2ddbe2a9af9d61088c40bfb9ed5551ffdd84b",
+        "blend": "f7b1c27819445782fc3f377d377a3d9598a796be28b5a0c6dc9a081117e60750",
+        "preview": "6d020b843c6da2e5bba3c1c5ac8f442f3f6f9022e08c4b178dd07130492bd9fb"
+      }
+    }
+  ]
+}
