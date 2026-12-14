@@ -10,12 +10,12 @@
       "blend": "characters/shared-head/model.blend",
       "preview": "characters/shared-head/preview.png",
       "license": "CC0-1.0",
-      "triangles": 7024,
+      "triangles": 7394,
       "animations": [],
       "sha256": {
-        "glb": "fcdf7fe64fbde3d7109ebac33b5a22d5373c9217359a60fd74d9783704021df0",
-        "blend": "ad61cfe4a7901e8a618ec19b1a6d747a85de5ab843787266eb96739e531c5066",
-        "preview": "799ef004d61a6cccd7699350dd93366f0bb1e39475c799514a5dd02669a2b174"
+        "glb": "b0154f7d5855a58f050645b6a5daa80d0619fc89af451699f53bf9df574e450b",
+        "blend": "57df0751855a8d0184123802b371115609c77c383b66f4985e4e2b55f5b509bc",
+        "preview": "b70f2a777acf0782577ec4816d39c1b120fd5c13598c32889ec0ea24d95502ef"
       }
     },
     {
@@ -26,13 +26,15 @@
       "glb": "characters/ribbon/model.glb",
       "blend": "characters/ribbon/model.blend",
       "preview": "characters/ribbon/preview.png",
+      "paint": "characters/ribbon/paint.png",
       "license": "CC0-1.0",
-      "triangles": 13204,
+      "triangles": 15962,
       "animations": [],
       "sha256": {
-        "glb": "1e1f49e1db16a4df86e8e79d9894633dc7c2fcfb1b917d1721391f22d4bcb53e",
-        "blend": "f062b9930d4ff319e2033b905c105b2edb79dea6b1bce5f589aa1a473c87b4f8",
-        "preview": "af8da79bceebd4618e615bff558e57a0ed78bd184a99ed5d51455895ddade1c4"
+        "glb": "e53277bb62056c327d83bb495de45ff61b6928688f9bc451fe66c571761af993",
+        "blend": "ef2f0ecbf989f0f60c7792c8c69ebab0ea05b33818df9ad8675ff0142f42904a",
+        "preview": "a69aa0c0941100e95aa92703b5c772963b0d8907d173aa37ab77a1fda4ac6bfb",
+        "paint": "94f33359d1174bc21eb24dca5d39e367a1a483348ee921ee553ab14046f7b2ce"
       }
     },
     {

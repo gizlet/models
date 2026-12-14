@@ -16,6 +16,11 @@ for source in sorted(root.glob("*/*/model.blend")):
             raise ValueError(f"Unpacked image {image.name} in {source}")
     if source.parent.name in {"shared-head","ribbon"}:
         face = bpy.data.objects["Face"].data
+        source_positions = face.attributes.get("StudioPosition")
+        if len(face.vertices) != 3703 or not source_positions:
+            raise ValueError(f"Missing CityCart source coordinates in {source}")
+        if len(face.loop_triangles) != 7394:
+            raise ValueError(f"Unexpected triangle count in {source}")
         snapshot = [tuple(vertex.co) for vertex in face.vertices], [tuple(poly.vertices) for poly in face.polygons]
         if base is not None and snapshot != base:
             raise ValueError("Shared head vertices or polygons differ")

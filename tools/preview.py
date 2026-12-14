@@ -32,7 +32,7 @@ def render(folder):
     scene.display.shading.light='FLAT'
     meshes=[obj for obj in scene.objects if obj.type=='MESH']
     if folder.name in ('shared-head','ribbon'):
-        scene.display.shading.color_type='MATERIAL'
+        scene.display.shading.color_type='TEXTURE' if folder.name=='ribbon' else 'MATERIAL'
         scene.display.shading.light='STUDIO'
         scene.display.shading.show_cavity=True
         scene.display.shading.cavity_type='WORLD'

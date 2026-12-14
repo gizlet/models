@@ -9,7 +9,9 @@ Open 3D models for games. Download a **GLB** for a self-contained glTF 2.0 asset
 | ![Clay bust](characters/shared-head/preview.png) | ![Ribbon, with glasses](characters/ribbon/preview.png) |
 | [Blender](characters/shared-head/model.blend) · [GLB](characters/shared-head/model.glb) | [Blender](characters/ribbon/model.blend) · [GLB](characters/ribbon/model.glb) |
 
-Start with **Ribbon** in Blender 4.5. In the Outliner, keep `01 Foundation` and switch off `05 Glasses` to remove the frames. The `02 Eyes` collection separates the whites, irises, pupils, highlights, brows and lashes. The hair, bows and collar each have their own collection. Replace individual objects or change their materials. The two examples share the same `Face` vertices and polygons, including the bridge of the nose, sockets, cheeks, lips and chin.
+The foundation is a refinement of the [CityCart neutral head](https://github.com/idy/citycart/blob/908b54ad1d0a0d574e86734b9712e8a79523851a/scripts/blender/build_face_studio.py) by Yan, also released here under CC0 with the creator’s permission. The new contour narrows the jaw and lengthens the chin without changing the eye or mouth loops. Both heads use the same 3,703 vertices and 7,394 triangles. The Blender mesh stores the original coordinates in `StudioPosition` so rebuilding preserves the texture alignment.
+
+Open **Ribbon** in Blender 4.5. Keep `01 Foundation` visible and toggle `03 Hair`, `04 Ribbons`, `05 Glasses` or `06 Collar` to customize the bust. Edit the packed [face texture](characters/ribbon/paint.png) to change the eyes, brows or smile.
 
 These two busts are static customization examples. The three full-body models below have their own rigs and proportions.
 
@@ -29,7 +31,7 @@ These two busts are static customization examples. The three full-body models be
 
 ## Sources and use
 
-The busts were built for this library. The Windbell assets are the editable models from [Windbell Isle v1.0.0](https://github.com/idy/windbell-isle-gizlet/tree/v1.0.0/art), shared here under CC0 by their creator. That dedication applies to the assets provided here. Game code, music and unrelated files remain under their own terms.
+The Windbell assets are the editable models from [Windbell Isle v1.0.0](https://github.com/idy/windbell-isle-gizlet/tree/v1.0.0/art), shared here under CC0 by their creator. That dedication applies to the assets provided here. Game code, music and unrelated files remain under their own terms.
 
 The three full-body characters use geometry or facial controls adapted from the CC0 VRoid Studio base おんなのこ１ロング by VRoid Project / pixiv. [Source and transformation details](https://github.com/idy/windbell-isle-gizlet/blob/v1.0.0/assets/ASSETS.md) · [VRoid base-model conditions](https://vroid.pixiv.help/hc/en-us/articles/4402614652569). The character paint uses original Codex-generated artwork. Keep the source notes with contributions so the next artist can find the originals.
 
@@ -37,10 +39,11 @@ The three full-body characters use geometry or facial controls adapted from the 
 
 [catalog.json](catalog.json) records stable IDs, bilingual names, relative paths, triangle counts, clip names, licenses and SHA-256 digests. Pin a Git revision when consuming the catalog. Each asset folder contains `model.blend`, `model.glb`, `preview.png` and an optional `paint.png`. Use the same structure for new characters, props and scenes.
 
-Run from the repository root with Blender 4.5, ImageMagick 7 and Python 3.10 or newer. The first command regenerates both example heads from one profile. It replaces their source and export files.
+Run from the repository root with Blender 4.5, ImageMagick 7 and Python 3.10 or newer. The first command rebuilds the neutral head from its stored studio coordinates. You can also append `-- /path/to/CityCart-studio.blend` to start from the original CityCart scene. The second command rebuilds Ribbon from the revised head. These commands replace the corresponding files in `characters/`.
 
 ```sh
 blender -b --factory-startup --python-exit-code 1 -P tools/head.py
+blender -b --factory-startup --python-exit-code 1 -P tools/ribbon.py
 blender -b --factory-startup --python-exit-code 1 -P tools/preview.py
 blender -b --factory-startup --python-exit-code 1 -P tools/check_blends.py
 python3 tools/catalog.py
