@@ -10,12 +10,12 @@
       "blend": "characters/shared-head/model.blend",
       "preview": "characters/shared-head/preview.png",
       "license": "CC0-1.0",
-      "triangles": 7024,
+      "triangles": 3384,
       "animations": [],
       "sha256": {
-        "glb": "fcdf7fe64fbde3d7109ebac33b5a22d5373c9217359a60fd74d9783704021df0",
-        "blend": "ad61cfe4a7901e8a618ec19b1a6d747a85de5ab843787266eb96739e531c5066",
-        "preview": "799ef004d61a6cccd7699350dd93366f0bb1e39475c799514a5dd02669a2b174"
+        "glb": "8c6fe787292a8a41bee7aa1e8fe057ac6b6841378c4137b32d6fd66b79ee7059",
+        "blend": "3d669dd41928a61e20bfdb3c29d649cb442e73fd530ec97c937fb079b5405786",
+        "preview": "e76119444e5763cb90581ab74052301d0a3e2714fc5df963291b74a69615500c"
       }
     },
     {
@@ -26,13 +26,83 @@
       "glb": "characters/ribbon/model.glb",
       "blend": "characters/ribbon/model.blend",
       "preview": "characters/ribbon/preview.png",
+      "paint": "characters/ribbon/paint.png",
       "license": "CC0-1.0",
-      "triangles": 13204,
+      "triangles": 15436,
       "animations": [],
       "sha256": {
-        "glb": "1e1f49e1db16a4df86e8e79d9894633dc7c2fcfb1b917d1721391f22d4bcb53e",
-        "blend": "f062b9930d4ff319e2033b905c105b2edb79dea6b1bce5f589aa1a473c87b4f8",
-        "preview": "af8da79bceebd4618e615bff558e57a0ed78bd184a99ed5d51455895ddade1c4"
+        "glb": "efa7db769337bad2d02771ce901d4a98a758cd21390cb3e97ca7b26a4197833d",
+        "blend": "1c2f67fd89584dfdc8b25b41405f757529cd40e7fa0969d2f3fd623a871e82f6",
+        "preview": "1034f5189c1a0499271f9b95e21d297e19f7673f345c54b7c73a70356564a3b3",
+        "paint": "21b1299a2a5ec21d3543a090417aa13b3e1f33cc2d5be466b9f72f9eafc4575b"
+      }
+    },
+    {
+      "id": "city-blaze",
+      "name": "Blaze",
+      "name_zh": "焰",
+      "category": "characters",
+      "glb": "characters/city-blaze/model.glb",
+      "blend": "characters/city-blaze/model.blend",
+      "preview": "characters/city-blaze/preview.png",
+      "license": "CC0-1.0",
+      "triangles": 10800,
+      "animations": [],
+      "sha256": {
+        "glb": "152fdbe2eb1111e0bd9ba89b1543ffc19f40d591dd8c583478a613bfa28017a3",
+        "blend": "00329fdc4f3f44fc605aae50800c42ba7d0eaec92f336f2201cfea353968675a",
+        "preview": "1f580f12396773b0557bd47a927ad3e402f2abcf4958e99ef6e684ec179b80ea"
+      }
+    },
+    {
+      "id": "city-sprout",
+      "name": "Sprout",
+      "name_zh": "小芽",
+      "category": "characters",
+      "glb": "characters/city-sprout/model.glb",
+      "blend": "characters/city-sprout/model.blend",
+      "preview": "characters/city-sprout/preview.png",
+      "license": "CC0-1.0",
+      "triangles": 9742,
+      "animations": [],
+      "sha256": {
+        "glb": "4fb1028876f8547e31f4f0754ae1e4dbef84c30268b0a768029b827b3debf35a",
+        "blend": "0d8911b637fa1c6f6ae92baeab63a46e4d66fb730c71ecd986fcfb6831f62c0f",
+        "preview": "fc5f0554efd0d9111c8ac0834a9a0a017fd07e341a07d31e086f095b0bc1f6d9"
+      }
+    },
+    {
+      "id": "city-aya",
+      "name": "Aya",
+      "name_zh": "绫",
+      "category": "characters",
+      "glb": "characters/city-aya/model.glb",
+      "blend": "characters/city-aya/model.blend",
+      "preview": "characters/city-aya/preview.png",
+      "license": "CC0-1.0",
+      "triangles": 9890,
+      "animations": [],
+      "sha256": {
+        "glb": "b9522f79deed573d87a590b4703e9d615485258a1f615de6f7b131eabde8197c",
+        "blend": "ea123af863983be1aa3d9a5f5a67d0912163d0159fc40bcc0d6122db11b344a7",
+        "preview": "84b6149f47fd480db2e832a96048ab326403985cdaf707fbfe4a436746233d17"
+      }
+    },
+    {
+      "id": "city-rin",
+      "name": "Rin",
+      "name_zh": "凛",
+      "category": "characters",
+      "glb": "characters/city-rin/model.glb",
+      "blend": "characters/city-rin/model.blend",
+      "preview": "characters/city-rin/preview.png",
+      "license": "CC0-1.0",
+      "triangles": 10060,
+      "animations": [],
+      "sha256": {
+        "glb": "362a03cd7cdb946a5c931f7f5600f1faf58c3e2a88a23a47412c5908f70f5a68",
+        "blend": "b364e5f7d2d1fb134da8311ce6c82b324a7b574a554e45a78cd1149a27ce6f6d",
+        "preview": "6df1de0668dc79b510e44dbecbd5107d3ac6408eb5555d319b0851de82ab0120"
       }
     },
     {
@@ -45,7 +115,7 @@
       "preview": "characters/courier/preview.png",
       "paint": "characters/courier/paint.png",
       "license": "CC0-1.0",
-      "triangles": 6500,
+      "triangles": 5952,
       "animations": [
         "Glide",
         "Joy",
@@ -57,10 +127,10 @@
         "Sea breeze"
       ],
       "sha256": {
-        "glb": "3734686394ccd827452eccc9f5856cf69b5f0ff91d99fc1c1bd4d1980b344eb4",
-        "blend": "70964f5422daecccc8e5a2065cde93c5f4a8fe1f9cbd908d255c79793119381a",
-        "preview": "2efa669ff5646435044492d3c9872ba85a01a309cc171f775b284cebdb71f407",
-        "paint": "ee5fa1e79a55988e6e8b40454af7e1d3596c6515c0bafc83434047263b0fb328"
+        "glb": "3db9a82c0e4985ca253798f18289331cae0569a4f3645170a95453044e42292d",
+        "blend": "c303febecf8dbc617b3e219f346ed783217f547c3644c555be61bdecc87d9204",
+        "preview": "b70a678e85af0dda836f10a5ac0de99dabbd2e509bba32fd9f394b5ca4f637ea",
+        "paint": "025bc9faa45e8a39112cfcab26fafeb119b783ce09e0c3db5a9d33516132c153"
       }
     },
     {
@@ -73,14 +143,14 @@
       "preview": "characters/minnow/preview.png",
       "paint": "characters/minnow/paint.png",
       "license": "CC0-1.0",
-      "triangles": 5212,
+      "triangles": 4752,
       "animations": [
         "ControlsAction"
       ],
       "sha256": {
-        "glb": "94d110f9c303fca28d52b6ac50265e4e87f8fc440933c9ef097095f01ce58c03",
-        "blend": "7f26c04c65f7825cd78b1b7f3af7cb9169e5b8c992938985470972fb19ecccad",
-        "preview": "d3a521284fd6b4d36e524da09d55945a32c3369186d1861b1e34f796f4d7097e",
+        "glb": "04013c4c86fd3727dce50f2c76670d919fdcb0e4a37855556058425993e5b99f",
+        "blend": "4735fbe09f3b3076889fea40b2c7622ba703fb9ece508e0995f085b8870476bd",
+        "preview": "a2f780f0c4bd7dbafa02ef498e3b05ffc1841a11428a2bf1ddce77afdcdda672",
         "paint": "6b3265109f7c25231749be731a40ee7b155feeef07a79018ad80af2bca5d79d2"
       }
     },
@@ -94,13 +164,115 @@
       "preview": "characters/skipper/preview.png",
       "paint": "characters/skipper/paint.png",
       "license": "CC0-1.0",
-      "triangles": 4390,
+      "triangles": 4392,
       "animations": [],
       "sha256": {
-        "glb": "12a60f431258f341178dd8cc46e78d16389bfb407075415d7891b0b659f11a9a",
-        "blend": "bbb047149b0b943183b8d12e1f7c570dc4c630e0c27c22c97e03c66bce78950c",
-        "preview": "d349f60819d28a8bac288c2aae7212e77d2fc7378f857bfd8ebf80e313675cfd",
+        "glb": "7e7abc40e727c5e371304100ad34e5cb70e4fe5d59b66abb2d3dfed9c69a7d12",
+        "blend": "4fb383faedd5209d46e8c1811b3137ef79382457a9ba3e83594b6d54fc9a77cb",
+        "preview": "876e44c3e9e2b5e03eefa880450fdab11b588ab3beca1ba89104f0c6a7bd6b2f",
         "paint": "7fa62e7d6782d6bae1ebcd13d8852b0178d89beb37ce897df0e5119051954c2c"
+      }
+    },
+    {
+      "id": "kart-base",
+      "name": "Kart Base",
+      "name_zh": "卡丁车白模",
+      "category": "vehicles",
+      "glb": "vehicles/kart-base/model.glb",
+      "blend": "vehicles/kart-base/model.blend",
+      "preview": "vehicles/kart-base/preview.png",
+      "license": "CC0-1.0",
+      "triangles": 3956,
+      "animations": [],
+      "sha256": {
+        "glb": "73a64dbf0b0ea79f5490e58731fdd1cda63adcd935d9459b6af7c4c5c525c426",
+        "blend": "3a3a63415e692864f0c7e224e92bc29ec8fa77cc223e1ec6c9775fd1ae78216f",
+        "preview": "a56ed54975e1e66c4af743f6ab111f75843efe206260fd5ca5a55d0ee871d56f"
+      }
+    },
+    {
+      "id": "kart-aurora",
+      "name": "Aurora 02",
+      "name_zh": "极光 02",
+      "category": "vehicles",
+      "glb": "vehicles/kart-aurora/model.glb",
+      "blend": "vehicles/kart-aurora/model.blend",
+      "preview": "vehicles/kart-aurora/preview.png",
+      "license": "CC0-1.0",
+      "triangles": 4236,
+      "animations": [],
+      "sha256": {
+        "glb": "6b6cab10ed61fab4b4a64dc09ff52d5827342cf0380b2a4917072a8ce116b9e3",
+        "blend": "5ef0f8acfdd7bea15ef83151887b6ac4fd66507f31edd33328669febcf31218c",
+        "preview": "44c409b5feb946e3775a8fcb8311fa9cfc47d0fcb1f4ab413778a6bad0400812"
+      }
+    },
+    {
+      "id": "kart-gale",
+      "name": "Gale",
+      "name_zh": "疾风",
+      "category": "vehicles",
+      "glb": "vehicles/kart-gale/model.glb",
+      "blend": "vehicles/kart-gale/model.blend",
+      "preview": "vehicles/kart-gale/preview.png",
+      "license": "CC0-1.0",
+      "triangles": 4690,
+      "animations": [],
+      "sha256": {
+        "glb": "05a72bf4a104eed76aa1cb921548c2a47935e1424ad327cb75b6db4583152104",
+        "blend": "df3ddbd162aa7ad6498483cb751d525ac891e1192b0d3f077a4d5ac713bb797b",
+        "preview": "6f417eb5778d54f7657cf099b434f692df4dd7fc1851c6a0ab614e5d3fa0a86c"
+      }
+    },
+    {
+      "id": "kart-blaze",
+      "name": "Blaze GT",
+      "name_zh": "赤焰",
+      "category": "vehicles",
+      "glb": "vehicles/kart-blaze/model.glb",
+      "blend": "vehicles/kart-blaze/model.blend",
+      "preview": "vehicles/kart-blaze/preview.png",
+      "license": "CC0-1.0",
+      "triangles": 4562,
+      "animations": [],
+      "sha256": {
+        "glb": "9b21109d67b4d07584ff305676bc9325bf41ce8fbdc0b62dbbdcf4c214e2f56c",
+        "blend": "483c1b35f9400abb9ee4ddf806e36011ab30f5144653d8555d397b62253b6c93",
+        "preview": "71c63f47c21298a4a95a4c8c68c6fe624d211cfee1279aadb827aafb2a3e1094"
+      }
+    },
+    {
+      "id": "city-bike",
+      "name": "City Bike 199",
+      "name_zh": "城市单车 199",
+      "category": "vehicles",
+      "glb": "vehicles/city-bike/model.glb",
+      "blend": "vehicles/city-bike/model.blend",
+      "preview": "vehicles/city-bike/preview.png",
+      "license": "CC0-1.0",
+      "triangles": 4558,
+      "animations": [],
+      "sha256": {
+        "glb": "3fd731bcbde3700a5f04d43ae8e096de7083d870c0e51afc149d92119700b3f7",
+        "blend": "01f2c75123cb1ab9f6784e3936e6c922fd0d60f88b52fc4895e86659f46bc8eb",
+        "preview": "24c1726f7ace7fc28407bd546e899b85242c12ba0cd9ed9138405a572b8c5e3a"
+      }
+    },
+    {
+      "id": "tofu-86",
+      "name": "Coupe 86",
+      "name_zh": "竞速轿跑 86",
+      "category": "vehicles",
+      "glb": "vehicles/tofu-86/model.glb",
+      "blend": "vehicles/tofu-86/model.blend",
+      "preview": "vehicles/tofu-86/preview.png",
+      "license": "CC0-1.0",
+      "triangles": 5822,
+      "animations": [],
+      "sha256": {
+        "glb": "1f83780297db76b72bb22f177e694d6b07c36dfc47cd374dfb7047d47f5bb5a5",
+        "blend": "e42021ec1254fd0da5acf493a73f2a74a2d54d8f16fe8fc598e3efaf6b06a34c",
+        "preview": "76b9c6187a6570f3691f8ba995e02e0c8bd8f945616f39127841f17cb94f192c"
       }
     },
     {
