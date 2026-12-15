@@ -9,16 +9,19 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PORTRAITS = [
-    ("characters", "shared-head", "Shared Head", "通用头部白模"),
+    ("characters", "shared-head", "Adult Head · 4.4 Heads Tall", "4.4 头身 · 成人头部白模"),
     ("characters", "ribbon", "Ribbon", "缎带少女"),
     ("characters", "city-blaze", "Blaze", "焰"),
     ("characters", "city-sprout", "Sprout", "小芽"),
     ("characters", "city-aya", "Aya", "绫"),
     ("characters", "city-rin", "Rin", "凛"),
 ]
-HEADS = {slug for _, slug, _, _ in PORTRAITS}
+HEAD_SOURCES = {slug: "shared-head" for _, slug, _, _ in PORTRAITS}
+HEAD_SOURCES["head-2.8"] = "head-2.8"
+REFERENCE_HEADS_TALL = {"head-2.8": 2.8, "shared-head": 4.4}
 ENTRIES = [
     *PORTRAITS,
+    ("characters", "head-2.8", "Child Head · 2.8 Heads Tall", "2.8 头身 · 儿童头部白模"),
     ("characters", "courier", "Wind Courier", "听风旅人"),
     ("characters", "minnow", "Minnow", "小满"),
     ("characters", "skipper", "Skipper", "船长妈妈"),
@@ -121,7 +124,7 @@ def build():
         paths = {key: (folder / name).relative_to(ROOT).as_posix() for key, name in files.items()}
         hashes = {key: hashlib.sha256((folder / name).read_bytes()).hexdigest() for key, name in files.items()}
         doc, binary, count = parse_glb(folder / files["glb"])
-        if slug in HEADS:
+        if slug in HEAD_SOURCES:
             portraits[slug] = topology(doc, binary)
         entry = dict(
             id=slug,
@@ -134,9 +137,23 @@ def build():
             animations=[clip["name"] for clip in doc.get("animations", [])],
             sha256=hashes,
         )
+        if slug in REFERENCE_HEADS_TALL:
+            ratio = REFERENCE_HEADS_TALL[slug]
+            require(str(ratio) in english and str(ratio) in chinese, f"{slug} has inconsistent labels")
+            entry["reference_heads_tall"] = ratio
         entries.append(entry)
         print(f"{slug:15} {count:6} triangles   {len(entry['animations'])} clips")
     common = portraits.pop("shared-head")
+    child = portraits.pop("head-2.8")
+    # Child and adult use the same face layout, with different coordinates
+    # and pose deltas. Check the actual indices as well as the key order.
+    require(child.keys() == common.keys(), "Child head has different material sections or keys")
+    for key, value in common.items():
+        if key in ("Face", "Scalp") or key.endswith(".indices"):
+            require(child[key] == value, f"Child topology differs at {key}")
+        else:
+            require(child[key][:3] == value[:3], f"Child accessor layout differs at {key}")
+    require(any(child[k] != common[k] for k in common if k.endswith(".vertices")), "Duplicate adult head")
     for slug, snapshot in portraits.items():
         for key in common.keys() | snapshot.keys():
             require(common.get(key) == snapshot.get(key), f"{slug} differs from shared-head at {key}")

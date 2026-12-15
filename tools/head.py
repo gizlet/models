@@ -1,19 +1,26 @@
 # SPDX-License-Identifier: MIT
-"""Validate the original VRoid mesh data and export the library head with Blender 4.5."""
+"""Validate and export a head with Blender 4.5. Pass -- head-2.8 for the child."""
 
+import argparse
 import hashlib
 import struct
+import sys
 from pathlib import Path
 
 import bpy
 
-FOLDER = Path(__file__).resolve().parents[1] / "characters" / "shared-head"
+CHARACTERS = Path(__file__).resolve().parents[1] / "characters"
 # Object-local geometry of the approved head. Exclude materials, transforms and
 # active expression weights so variants can change their appearance and pose.
 ORIGINAL = {
     "Face": "1972ed03ae229b6e18d0e721e0ab1e65b7f5adcd4bf3e8f0308915bfd32c47ad",
     "Scalp": "665da887e81c736630c425eafd44402c157ad6f4023da6e99dd547845ce20183",
 }
+CHILD = {
+    "Face": "3f4f2656bf3867bf0a132c5ae1eddf3a81d1f55cb58ea88174707f1e321b41d4",
+    "Scalp": "0461ff86c332b8cdf5fe61443979bf21d14da7da1f5390c77c43b9729436f751",
+}
+HEADS = {"shared-head": ORIGINAL, "head-2.8": CHILD}
 
 
 def fingerprint(mesh):
@@ -34,18 +41,19 @@ def fingerprint(mesh):
     return digest.hexdigest()
 
 
-def validate():
-    for name, expected in ORIGINAL.items():
+def validate(slug="shared-head"):
+    for name, expected in HEADS[slug].items():
         mesh = bpy.context.scene.objects[name].data
         if fingerprint(mesh) != expected:
             raise ValueError(f"{bpy.data.filepath}: {name} geometry, topology or shape keys changed")
 
 
-def export():
-    bpy.ops.wm.open_mainfile(filepath=str(FOLDER / "model.blend"), load_ui=False, use_scripts=False)
-    validate()
+def export(slug="shared-head"):
+    folder = CHARACTERS / slug
+    bpy.ops.wm.open_mainfile(filepath=str(folder / "model.blend"), load_ui=False, use_scripts=False)
+    validate(slug)
     bpy.ops.export_scene.gltf(
-        filepath=str(FOLDER / "model.glb"),
+        filepath=str(folder / "model.glb"),
         export_format="GLB",
         export_yup=True,
         export_morph=True,
@@ -56,4 +64,7 @@ def export():
 
 
 if __name__ == "__main__":
-    export()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("slug", nargs="?", choices=HEADS, default="shared-head")
+    options = parser.parse_args(sys.argv[sys.argv.index("--") + 1 :] if "--" in sys.argv else [])
+    export(options.slug)

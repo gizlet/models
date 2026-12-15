@@ -74,7 +74,7 @@ def studio(scene, folder, center, rotation, span):
     portrait = folder.parent.name == "characters"
     scene.render.engine = "CYCLES"
     scene.view_settings.view_transform = "Khronos PBR Neutral"
-    scene.view_settings.exposure = -0.25 if folder.name in {"shared-head", "kart-base"} else 0.0
+    scene.view_settings.exposure = -0.25 if folder.name in {"shared-head", "head-2.8", "kart-base"} else 0.0
     scene.cycles.samples = 56 if portrait else 24
     scene.cycles.use_denoising = True
     scene.cycles.max_bounces = 4

@@ -2,6 +2,18 @@
 
 Download a **GLB** to load a self-contained glTF 2.0 model, or choose **Blender** for editable meshes, materials and controls. The models, textures and previews in this collection use [CC0 1.0](LICENSE). Credit is welcome and optional. The [build tools](tools/) use [MIT](tools/LICENSE). See [sources and license records](SOURCES.md) for the original assets and changes.
 
+## Head templates by proportion
+
+| Child Head · 2.8 头身 · 儿童头部白模 | Adult Head · 4.4 头身 · 成人头部白模 |
+| --- | --- |
+| ![Child head](characters/head-2.8/preview.png) | ![Adult head](characters/shared-head/preview.png) |
+| [Blender](characters/head-2.8/model.blend) · [GLB](characters/head-2.8/model.glb) | [Blender](characters/shared-head/model.blend) · [GLB](characters/shared-head/model.glb) |
+| Wind Courier and Minnow · 听风旅人、小满 | Skipper · 船长妈妈 |
+
+The numbers describe the bodies these heads fit in the [Windbell Isle character update](https://github.com/idy/windbell-isle-gizlet/tree/6f52ac0bd25b413eb64fca4d7bcaf3a1565434d6/art). Divide standing height from sole to crown by head height from chin to crown. Exclude hair, hats and ornaments. For a new character, divide its height by the desired ratio to find the head height. The catalog exposes these reference values as `reference_heads_tall`.
+
+Both templates have 3,384 triangles, a separate scalp and 42 matching expression controls. The child has fuller cheeks and a shorter jaw. The adult retains the original `shared-head` ID and file paths for existing projects.
+
 ## One head, six portraits
 
 | Shared Head · 通用头部白模 | Ribbon · 缎带少女 |
@@ -69,14 +81,15 @@ python3 tools/catalog.py --check
 blender -b --factory-startup --python-exit-code 1 -P tools/check_blends.py
 ```
 
-The Blender check verifies packed resources and the original face and scalp geometry in all six portraits. It also compares the saved expression weights with the corresponding GLB. The catalog check compares the exported vertices, indices and all morph displacements across every material section, including sparse targets.
+The Blender check verifies packed resources, the geometry of each head and the saved expression weights against the GLB. The catalog check compares the six original portraits vertex by vertex, including sparse morph targets. It also checks that the child retains matching indices, vertex counts and expression names while allowing its shape and expression displacements to differ.
 
 ### Rebuild assets
 
-These commands overwrite the corresponding outputs. The shared head uses the included Blender file as its source. Ribbon uses the same file and its skin map.
+These commands overwrite the corresponding outputs. Each head uses its included Blender file as its source. Ribbon uses the adult head and its skin map.
 
 ```sh
 blender -b --factory-startup --python-exit-code 1 -P tools/head.py
+blender -b --factory-startup --python-exit-code 1 -P tools/head.py -- head-2.8
 blender -b --factory-startup --python-exit-code 1 -P tools/ribbon.py
 ```
 
@@ -90,7 +103,7 @@ blender -b --factory-startup --python-exit-code 1 -P tools/city_vehicles.py -- /
 The preview tool reimports the exported GLBs. Pass model IDs after `--` to update only those images, or omit the argument list to render the entire library. Regenerate the catalog after the previews and rerun both checks above.
 
 ```sh
-blender -b --factory-startup --python-exit-code 1 -P tools/preview.py -- shared-head ribbon
+blender -b --factory-startup --python-exit-code 1 -P tools/preview.py -- head-2.8 shared-head ribbon
 python3 tools/catalog.py
 ```
 

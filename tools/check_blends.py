@@ -33,8 +33,9 @@ def check(source):
     for image in bpy.data.images:
         if image.source == "FILE" and image.users and image.type == "IMAGE" and not image.packed_file:
             raise ValueError(f"Unpacked image {image.name} in {source}")
-    if source.parent.name in catalog.HEADS:
-        head.validate()
+    foundation = catalog.HEAD_SOURCES.get(source.parent.name)
+    if foundation:
+        head.validate(foundation)
         check_expression(source)
     print(source.relative_to(catalog.ROOT), len(models), "editable meshes")
 

@@ -3,8 +3,8 @@
   "models": [
     {
       "id": "shared-head",
-      "name": "Shared Head",
-      "name_zh": "通用头部白模",
+      "name": "Adult Head · 4.4 Heads Tall",
+      "name_zh": "4.4 头身 · 成人头部白模",
       "category": "characters",
       "glb": "characters/shared-head/model.glb",
       "blend": "characters/shared-head/model.blend",
@@ -16,7 +16,8 @@
         "glb": "8c6fe787292a8a41bee7aa1e8fe057ac6b6841378c4137b32d6fd66b79ee7059",
         "blend": "3d669dd41928a61e20bfdb3c29d649cb442e73fd530ec97c937fb079b5405786",
         "preview": "e76119444e5763cb90581ab74052301d0a3e2714fc5df963291b74a69615500c"
-      }
+      },
+      "reference_heads_tall": 4.4
     },
     {
       "id": "ribbon",
@@ -104,6 +105,24 @@
         "blend": "b364e5f7d2d1fb134da8311ce6c82b324a7b574a554e45a78cd1149a27ce6f6d",
         "preview": "6df1de0668dc79b510e44dbecbd5107d3ac6408eb5555d319b0851de82ab0120"
       }
+    },
+    {
+      "id": "head-2.8",
+      "name": "Child Head · 2.8 Heads Tall",
+      "name_zh": "2.8 头身 · 儿童头部白模",
+      "category": "characters",
+      "glb": "characters/head-2.8/model.glb",
+      "blend": "characters/head-2.8/model.blend",
+      "preview": "characters/head-2.8/preview.png",
+      "license": "CC0-1.0",
+      "triangles": 3384,
+      "animations": [],
+      "sha256": {
+        "glb": "fddd5be56fdade220eb4050f9ddf9159559a6fbb2f1ad11896c258013eaccf3d",
+        "blend": "4e0f9bbcff6a915c1895b3a29097a8ec29c4927b3461b759bb90740a7073059f",
+        "preview": "2680bafe4bf61f340329b08994fef0b80135ec3b54d7334b255e59089e37740e"
+      },
+      "reference_heads_tall": 2.8
     },
     {
       "id": "courier",
